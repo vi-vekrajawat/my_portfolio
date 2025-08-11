@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VK Thakur — Full-Stack Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #6f42c1;
+      /* purple */
+      --accent-2: #06b6d4;
+      /* teal */
+      --muted: #6c757d;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, rgba(111, 66, 193, 0.08), rgba(6, 182, 212, 0.04));
+      padding: 6rem 0 4rem;
+    }
+
+    .badge-accent {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 600
+    }
+
+    .nav-link {
+      color: var(--muted) !important
+    }
+
+    .project-card img {
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px
+    }
+    .project-card:hover{
+      transform: scale(1) translateY(-3px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+      /* color: white; */
+
+    }
+
+    .skill-pill {
+      background: #f1f4f8;
+      border-radius: 999px;
+      padding: 6px 12px;
+      margin: 4px;
+      display: inline-block
+    }
+
+    .skill-pill:hover {
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      transform: scale(1.008) translateY(-3px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+      color: white;
+    }
+
+    .cta-primary {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      border: none;
+      color: #fff
+    }
+
+    .footer {
+      background: #0f1724;
+      color: #cbd5e1;
+      padding: 2rem 0
+    }
+
+    @media (max-width:767px) {
+      .hero {
+        padding: 3.5rem 0
+      }
+
+      .project-card img {
+        height: 140px
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-black  shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="#">Vivek Singh</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse text-white " id="navmenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center ">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-3"><a class="btn btn-outline-secondary" href="#contact">Hire Me</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <small class="text-uppercase text-muted">Full-Stack Developer • Freelancer • Founder-to-be</small>
+          <h1 class="display-5 mt-2">I build reliable, scalable web apps — <span class="badge-accent">MERN & Java</span>
+          </h1>
+          <p class="lead text-muted">I design and develop responsive web applications with clean architecture
+            (DAO/Service), JWT authentication, and database-backed systems using MongoDB & MySQL.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#contact" class="btn cta-primary btn-lg">Hire Me</a>
+            <a href="#projects" class="btn btn-outline-primary btn-lg">View Projects</a>
+          </div>
+          <div class="mt-4">
+            <span class="me-3"><strong>Location:</strong> India</span>
+            <span><strong>Email:</strong> <a href="mailto:vkthakur@example.com">iamvivekrajawat@gmail.com</a></span>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center mt-4 mt-lg-0">
+          <img src="./vvek_picture.jpg" alt="VK Thakur" class="rounded-circle shadow"
+            style="width:220px;height:220px;object-fit:cover">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <!-- ABOUT -->
+      <section id="about" class="mb-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <h2>About Me</h2>
+            <p class="text-muted">Hi — I'm <strong>Vivek</strong>. I’ve been building web apps and tools using MERN,
+              Java, and SQL. I focus on practical, maintainable solutions: layered architecture, secure authentication,
+              and intuitive UI. I enjoy turning complex problems into simple, reliable products.</p>
+            <div class="mt-3">
+              <h6 class="mb-2">Core Skills</h6>
+              <div>
+                <span class="skill-pill">Javascript</span>
+                <span class="skill-pill">Java (Core)</span>
+                <span class="skill-pill">React.js</span>
+                <span class="skill-pill">Node.js</span>
+                <span class="skill-pill">Express.js</span>
+                <span class="skill-pill">MongoDB</span>
+                <span class="skill-pill">MySQL</span>
+                <span class="skill-pill">Figma</span>
+                <span class="skill-pill">JWT & Auth</span>
+                <span class="skill-pill">bootstrap</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="card shadow-sm p-3">
+              <h6>Quick Facts</h6>
+              <ul class="list-unstyled mb-0">
+                <li><strong>Experience:</strong> Projects in MERN, Java Swing, and full-stack systems</li>
+                <li><strong>Preferred Work:</strong> Web apps, dashboards, booking systems, assignment portals</li>
+                <li><strong>Availability:</strong> Open for freelancing</li>
+                <li><strong>Goal:</strong> Short-term freelancing → scale to startup</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="mb-5">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="mb-0">Featured Projects</h2>
+          <a href="https://github.com/vi-vekrajawat" class="text-decoration-none">View all on GitHub →</a>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <!-- Project 1 -->
+          <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="./Screenshot 2025-08-11 103232.png" class="card-img-top" alt="Assignment Management">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Assignment Management System</h5>
+                <p class="card-text text-muted">MERN stack app with JWT auth, file uploads, role-based access (admin,
+                  teacher, student), and batch filtering.</p>
+                <div class="mt-auto d-flex gap-2">
+                  <a href="https://minor-project-frontend-8yub.onrender.com"
+                    class="btn btn-sm btn-outline-primary">Live</a>
+                  <a href="https://github.com/vi-vekrajawat/project_backend"
+                    class="btn btn-sm btn-outline-secondary">Code</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="./Screenshot 2025-08-11 110701.png" class="card-img-top" alt="City Beggar Tracker">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">E-Commerce Platform</h5>
+                <p class="card-text text-muted">A dynamic JavaScript DOM-based e-commerce application featuring product
+                  listings, cart management, search & filter functionality, and interactive UI updates without page
+                  reloads.
+                </p>
+                <div class="mt-auto d-flex gap-2">
+                  <a href="https://taupe-cupcake-e35ae4.netlify.app/" class="btn btn-sm btn-outline-primary">Live</a>
+                  <a href="https://github.com/vi-vekrajawat/Dom_project.git"
+                    class="btn btn-sm btn-outline-secondary">Code</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="./Screenshot 2025-08-11 114606.png" class="card-img-top" alt="Flipkart Inspired">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Flipkart-Inspired Homepage</h5>
+                <p class="card-text text-muted">Responsive HTML & CSS layout with carousel, navigation, and product
+                  sections — focused on preserving original design intent.</p>
+                <div class="mt-auto d-flex gap-2">
+                  <a href="https://gorgeous-gaufre-9c9d42.netlify.app/" class="btn btn-sm btn-outline-primary">Live</a>
+                  <a href="https://github.com/vi-vekrajawat/FlipKart_clone.git"
+                    class="btn btn-sm btn-outline-secondary">Code</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <!-- <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="https://via.placeholder.com/600x360.png?text=ATM+Simulator" class="card-img-top" alt="ATM Simulator">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">ATM Simulator (Java Swing)</h5>
+                <p class="card-text text-muted">NetBeans-compatible Java Swing project with MySQL backend and layered architecture (DAO → Service → UI).</p>
+                <div class="mt-auto d-flex gap-2">
+                  <a href="#" class="btn btn-sm btn-outline-primary">Demo</a>
+                  <a href="#" class="btn btn-sm btn-outline-secondary">Code</a>
+                </div>
+              </div>
+            </div>
+          </div> -->
+
+          <!-- Project 5 -->
+          <!-- <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="https://via.placeholder.com/600x360.png?text=Hotel+Booking+System" class="card-img-top" alt="Hotel Booking System">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Cafe Management System</h5>
+                <p class="card-text text-muted">Console + JDBC + MySQL project demonstrating booking flows and layered architecture.</p>
+                <div class="mt-auto d-flex gap-2">
+                  <a href="#" class="btn btn-sm btn-outline-primary">Demo</a>
+                  <a href="#" class="btn btn-sm btn-outline-secondary">Code</a>
+                </div>
+              </div>
+            </div>
+          </div> -->
+
+          <!-- Project 6 -->
+          <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="https://via.placeholder.com/600x360.png?text=Motivational+Quotes+Site" class="card-img-top"
+                alt="Motivational Quotes">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Motivational Quotes</h5>
+                <p class="card-text text-muted">Simple responsive site with dropdown menus and themed UI for daily
+                  quotes.</p>
+                <div class="mt-auto d-flex gap-2">
+                  <a href="#" class="btn btn-sm btn-outline-primary">Live</a>
+                  <a href="#" class="btn btn-sm btn-outline-secondary">Code</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services" class="mb-5">
+        <h2>Services</h2>
+        <div class="row g-4 mt-2">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm p-3">
+              <h5>Web App Development</h5>
+              <p class="text-muted">Custom MERN or Node+MySQL apps — dashboards, admin panels, booking & management
+                systems.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm p-3">
+              <h5>Frontend & UI Improvements</h5>
+              <p class="text-muted">Pixel-perfect responsive pages, redesigns, and UI component work (React or static
+                HTML/CSS).</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm p-3">
+              <h5>API & Backend</h5>
+              <p class="text-muted">Secure REST APIs, authentication, database design, and performance improvements.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="mb-5">
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <h2>Contact Me</h2>
+            <p class="text-muted">Want to hire me or discuss a project? Fill the form or email me directly.</p>
+            <form action="mailto:vkthakur@example.com" method="post" enctype="text/plain">
+              <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input class="form-control" name="name" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input class="form-control" type="email" name="email" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" name="message" rows="5" required></textarea>
+              </div>
+              <button class="btn cta-primary">Send Message</button>
+            </form>
+          </div>
+          <div class="col-lg-6">
+            <div class="card shadow-sm p-3">
+              <h6 class="mb-2">Contact Details</h6>
+              <p class="mb-1"><strong>Email:</strong> <a
+                  href="mailto:iamvivekrajawat@gmail.com">iamvivekrajawat@gmail.com</a></p>
+              <p class="mb-1"><strong>LinkedIn:</strong> <a
+                  href="http://www.linkedin.com/in/Vivek-singh-648618315">LinkedIn</a></p>
+              <p class="mb-1"><strong>GitHub:</strong> <a href="https://github.com/vi-vekrajawat">github.com</a></p>
+              <hr>
+              <h6>Pricing (starter)</h6>
+              <ul class="list-unstyled">
+                <li>Landing page — ₹2,500</li>
+                <li>Small web app (2–4 pages) — ₹8,000</li>
+                <li>Custom backend/API — ₹5,000+</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>
+        <strong>Vivek Thakur</strong>
+        <div class="text-muted">Full-Stack Developer • MERN & Java</div>
+      </div>
+      <div class="text-end">
+        <small>Built with ❤️ • Ready for freelancing</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
