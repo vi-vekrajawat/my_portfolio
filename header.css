@@ -1,0 +1,12 @@
+ .hero {
+      background: linear-gradient(120deg, rgba(111, 66, 193, 0.08), rgba(6, 182, 212, 0.04));
+      padding: 6rem 0 4rem;
+  }
+
+  .badge-accent {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 600
+  }

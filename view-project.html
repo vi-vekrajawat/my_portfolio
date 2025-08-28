@@ -1,0 +1,336 @@
+<!-- <head>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+      <style>
+          :root {
+              --accent: #6f42c1;
+              /* purple */
+      --accent-2: #06b6d4;
+      /* teal */
+      --muted: #6c757d;
+    }
+    
+    body {
+        font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    .project-card img {
+        height: 180px;
+        object-fit: cover;
+        border-radius: 8px
+    }
+    .project-card:hover{
+        transform: scale(1) translateY(-3px);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+        /* color: white; */
+        
+    }
+    .project-card img {
+        height: 140px
+    }
+
+</style>
+<section id="projects" class="mb-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="mb-0">Featured Projects</h2>
+        <a href="https://github.com/vi-vekrajawat" class="text-decoration-none">View all on GitHub →</a>
+    </div>
+    
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+                <img src="./Screenshot 2025-08-11 103232.png" class="card-img-top" alt="Assignment Management">
+                <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Assignment Management System</h5>
+                <p class="card-text text-muted">MERN stack app with JWT auth, file uploads, role-based access (admin,
+                    teacher, student), and batch filtering.</p>
+                    <div class="mt-auto d-flex gap-2">
+                        <a href="https://minor-project-frontend-8yub.onrender.com"
+                        class="btn btn-sm btn-outline-primary">Live</a>
+                        <a href="https://github.com/vi-vekrajawat/project_backend"
+                        class="btn btn-sm btn-outline-secondary">Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+                <img src="./Screenshot 2025-08-11 110701.png" class="card-img-top" alt="City Beggar Tracker">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">E-Commerce Platform</h5>
+                    <p class="card-text text-muted">A dynamic JavaScript DOM-based e-commerce application featuring product
+                        listings, cart management, search & filter functionality, and interactive UI updates without page
+                        reloads.
+                    </p>
+                    <div class="mt-auto d-flex gap-2">
+                        <a href="https://taupe-cupcake-e35ae4.netlify.app/" class="btn btn-sm btn-outline-primary">Live</a>
+                        <a href="https://github.com/vi-vekrajawat/Dom_project.git"
+                        class="btn btn-sm btn-outline-secondary">Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+                <img src="./Screenshot 2025-08-11 114606.png" class="card-img-top" alt="Flipkart Inspired">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Flipkart-Inspired Homepage</h5>
+                    <p class="card-text text-muted">Responsive HTML & CSS layout with carousel, navigation, and product
+                        sections — focused on preserving original design intent.</p>
+                        <div class="mt-auto d-flex gap-2">
+                            <a href="https://gorgeous-gaufre-9c9d42.netlify.app/" class="btn btn-sm btn-outline-primary">Live</a>
+                            <a href="https://github.com/vi-vekrajawat/FlipKart_clone.git"
+                            class="btn btn-sm btn-outline-secondary">Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="https://via.placeholder.com/600x360.png?text=ATM+Simulator" class="card-img-top" alt="ATM Simulator">
+              <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">ATM Simulator (Java Swing)</h5>
+                  <p class="card-text text-muted">NetBeans-compatible Java Swing project with MySQL backend and layered architecture (DAO → Service → UI).</p>
+                  <div class="mt-auto d-flex gap-2">
+                      <a href="#" class="btn btn-sm btn-outline-primary">Demo</a>
+                      <a href="#" class="btn btn-sm btn-outline-secondary">Code</a>
+                    </div>
+                </div>
+            </div>
+        </div> 
+        
+        <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+                <img src="https://via.placeholder.com/600x360.png?text=Hotel+Booking+System" class="card-img-top" alt="Hotel Booking System">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Cafe Management System</h5>
+                    <p class="card-text text-muted">Console + JDBC + MySQL project demonstrating booking flows and layered architecture.</p>
+                    <div class="mt-auto d-flex gap-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary">Demo</a>
+                        <a href="#" class="btn btn-sm btn-outline-secondary">Code</a>
+                    </div>
+                </div>
+            </div>
+        </div> 
+        <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+                <img src="https://via.placeholder.com/600x360.png?text=Motivational+Quotes+Site" class="card-img-top"
+                alt="Motivational Quotes">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Motivational Quotes</h5>
+                    <p class="card-text text-muted">Simple responsive site with dropdown menus and themed UI for daily
+                        quotes.</p>
+                        <div class="mt-auto d-flex gap-2">
+                            <a href="#" class="btn btn-sm btn-outline-primary">Live</a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary">Code</a>
+                        </div>
+                    </div>
+                </div>
+          </div>
+          
+        </div>
+    </section>
+    
+</head> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonts (Optional for better UI) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent: #6f42c1; /* purple */
+      --accent-2: #06b6d4; /* teal */
+      --muted: #6c757d;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #f9f9f9;
+      padding: 2rem;
+    }
+
+    h2 {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .project-card {
+      transition: all 0.3s ease;
+      border: none;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .project-card img {
+      height: 160px;
+      object-fit: cover;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    .card-title {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-outline-primary {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-outline-primary:hover {
+      background-color: var(--accent);
+      color: #fff;
+    }
+
+    .btn-outline-secondary:hover {
+      background-color: var(--accent-2);
+      color: #fff;
+      border-color: var(--accent-2);
+    }
+
+     .github-link {
+    width: 180px;
+    height: 50px;
+    line-height: 50px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    color: var(--accent);
+  }
+
+  .github-link:hover {
+    background-color: var(--accent);
+    color: white;
+  }
+  </style>
+</head>
+
+<body>
+
+  <!-- Your Project Section Starts Here -->
+  <section id="projects" class="mb-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="mb-0">🚀 Featured Projects</h2>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      <!-- Paste your project cards here (same as before) -->
+      <!-- Example Project Card: -->
+      <div class="col">
+        <div class="card project-card h-100 shadow-sm">
+          <img src="./Screenshot 2025-08-11 103232.png" class="card-img-top" alt="Assignment Management">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Assignment Management System</h5>
+            <p class="card-text text-muted">MERN stack app with JWT auth, file uploads, role-based access (admin,
+              teacher, student), and batch filtering.</p>
+            <div class="mt-auto d-flex gap-2">
+              <a href="https://minor-project-frontend-8yub.onrender.com" class="btn btn-sm btn-outline-primary">Live</a>
+              <a href="https://github.com/vi-vekrajawat/project_backend" class="btn btn-sm btn-outline-secondary">Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- project 2 -->
+        <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+                <img src="./Screenshot 2025-08-11 110701.png" class="card-img-top" alt="City Beggar Tracker">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">E-Commerce Platform</h5>
+                    <p class="card-text text-muted">A dynamic JavaScript DOM-based e-commerce application featuring product
+                        listings, cart management, search & filter functionality, and interactive UI updates without page
+                        reloads.
+                    </p>
+                    <div class="mt-auto d-flex gap-2">
+                        <a href="https://taupe-cupcake-e35ae4.netlify.app/" class="btn btn-sm btn-outline-primary">Live</a>
+                        <a href="https://github.com/vi-vekrajawat/Dom_project.git"
+                        class="btn btn-sm btn-outline-secondary">Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+<!-- project 3 -->
+  <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+                <img src="./Screenshot 2025-08-11 114606.png" class="card-img-top" alt="Flipkart Inspired">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Flipkart-Inspired Homepage</h5>
+                    <p class="card-text text-muted">Responsive HTML & CSS layout with carousel, navigation, and product
+                        sections — focused on preserving original design intent.</p>
+                        <div class="mt-auto d-flex gap-2">
+                            <a href="https://gorgeous-gaufre-9c9d42.netlify.app/" class="btn btn-sm btn-outline-primary">Live</a>
+                            <a href="https://github.com/vi-vekrajawat/FlipKart_clone.git"
+                            class="btn btn-sm btn-outline-secondary">Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="https://via.placeholder.com/600x360.png?text=ATM+Simulator" class="card-img-top" alt="ATM Simulator">
+              <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">ATM Simulator (Java Swing)</h5>
+                  <p class="card-text text-muted">NetBeans-compatible Java Swing project with MySQL backend and layered architecture (DAO → Service → UI).</p>
+                  <div class="mt-auto d-flex gap-2">
+                      <a href="#" class="btn btn-sm btn-outline-primary">Demo</a>
+                      <a href="#" class="btn btn-sm btn-outline-secondary">Code</a>
+                    </div>
+                </div>
+            </div>
+        </div> 
+        
+        <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+                <img src="https://via.placeholder.com/600x360.png?text=Hotel+Booking+System" class="card-img-top" alt="Hotel Booking System">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Cafe Management System</h5>
+                    <p class="card-text text-muted">Console + JDBC + MySQL project demonstrating booking flows and layered architecture.</p>
+                    <div class="mt-auto d-flex gap-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary">Demo</a>
+                        <a href="#" class="btn btn-sm btn-outline-secondary">Code</a>
+                    </div>
+                </div>
+            </div>
+        </div> 
+        <div class="col">
+            <div class="card project-card h-100 shadow-sm">
+                <img src="https://via.placeholder.com/600x360.png?text=Motivational+Quotes+Site" class="card-img-top"
+                alt="Motivational Quotes">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Motivational Quotes</h5>
+                    <p class="card-text text-muted">Simple responsive site with dropdown menus and themed UI for daily
+                        quotes.</p>
+                        <div class="mt-auto d-flex gap-2">
+                            <a href="#" class="btn btn-sm btn-outline-primary">Live</a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary">Code</a>
+                        </div>
+                    </div>
+                </div>
+          </div>
+          
+      <!-- Repeat other cards... -->
+    </div>
+   <div class="text-center mt-5">
+  <button class="btn btn-outline-primary github-btn">
+    <a href="https://github.com/vi-vekrajawat" class="github-link">View all on GitHub →</a>
+  </button>
+</div>
+  </section>
+
+</body>
+</html>

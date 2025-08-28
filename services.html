@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services Slider</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="sevices.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-black shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-white" href="#">Vivek Singh</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse text-white" id="navmenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="./view-project.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="./services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-3"><a class="btn btn-outline-secondary text-white" href="#contact">Hire Me</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Services Section -->
+<section id="services" class="mb-5">
+  <h2>Services</h2>
+
+  <div class="slider-container">
+    <div class="slider-track">
+      
+      <div class="slide">
+        <div class="card">
+          <img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/is_web_development_good_career.jpg" alt="Web App Development">
+          <div class="card-content">
+            <h5>Web Development</h5>
+            <p>Custom MERN or Node+MySQL apps — dashboards, admin panels, booking & management systems.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="card">
+          <img src="https://builtin.com/sites/www.builtin.com/files/2022-07/what-is-ui.jpg" alt="Frontend UI Improvements">
+          <div class="card-content">
+            <h5>Frontend & UI Improvements</h5>
+            <p>Pixel-perfect responsive pages, redesigns, and UI component work (React or static HTML/CSS).</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="card">
+          <img src="https://kodakco.sgp1.digitaloceanspaces.com/blog/wp-content/uploads/2024/06/03182158/Backend-Dev.-New-background-1024x421.jpg" alt="API Backend">
+          <div class="card-content">
+            <h5>API & Backend</h5>
+            <p>Secure REST APIs, authentication, database design, and performance improvements.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="nav-buttons">
+    <button class="active"></button>
+    <button></button>
+    <button></button>
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const track = document.querySelector('.slider-track');
+  const buttons = document.querySelectorAll('.nav-buttons button');
+  let currentIndex = 0;
+
+  buttons.forEach((btn, index) => {
+    btn.addEventListener('click', () => {
+      currentIndex = index;
+      track.style.transform = `translateX(-${index * 100}%)`;
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
